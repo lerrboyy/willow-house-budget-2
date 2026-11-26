@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Willow House — the Alvarez family budget</title>
+<meta name="description" content="Willow House is the Alvarez family's household budget: envelopes, bills, savings jars and monthly reports, all in one warm place.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#view">Skip to the budget</a>
+<header class="site-header">
+  <div class="brand">
+    <svg class="house-mark" viewBox="0 0 64 64" width="44" height="44" role="img" aria-label="Willow House — a little house under a willow tree">
+      <path d="M8 34 L32 12 L56 34 V56 H8 Z" fill="#1d4a38"/>
+      <rect x="27" y="40" width="10" height="16" rx="1" fill="#faf6ee"/>
+      <rect x="15" y="38" width="8" height="8" fill="#faf6ee"/>
+      <rect x="41" y="38" width="8" height="8" fill="#faf6ee"/>
+      <path d="M32 12 C24 4 12 6 10 14 C18 12 26 16 32 12 Z" fill="#7ba05b"/>
+      <path d="M32 12 C40 4 52 6 54 14 C46 12 38 16 32 12 Z" fill="#7ba05b"/>
+    </svg>
+    <div>
+      <p class="brand-name">Willow House</p>
+      <p class="brand-sub">The Alvarez family budget</p>
+    </div>
+  </div>
+  <nav id="main-nav" aria-label="Sections">
+    <a href="#/">Dashboard</a>
+    <a href="#/transactions">Transactions</a>
+    <a href="#/budgets">Budgets</a>
+    <a href="#/bills">Bills</a>
+    <a href="#/goals">Goals</a>
+    <a href="#/reports">Reports</a>
+  </nav>
+  <label class="month-pick">Month
+    <select id="month-switch" aria-label="Choose month">
+      <option value="2026-11">November 2026</option>
+      <option value="2026-10">October 2026</option>
+    </select>
+  </label>
+</header>
+<main id="view" tabindex="-1"></main>
+<footer class="site-footer">
+  <p>Willow House — a household budget for Maya, Dan, Sofia &amp; Leo Alvarez. Every figure comes from the family's own ledger; nothing leaves this browser.</p>
+  <p><a href="#/">Dashboard</a> · <a href="#/transactions">Transactions</a> · <a href="#/budgets">Budgets</a> · <a href="#/bills">Bills</a> · <a href="#/goals">Goals</a> · <a href="#/reports">Reports</a></p>
+  <p><button type="button" class="btn small" id="reset-demo" data-action="reset-demo">Reset demo data</button></p>
+</footer>
+<script src="data.js"></script>
+<script src="store.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
